@@ -1,0 +1,129 @@
+{
+ "firma": "RWH Franken GmbH",
+ "firma_genitiv": "der RWH Franken GmbH",
+ "stelle": "Vertriebsinnendienst Agrar/Lager (m/w/d)",
+ "ort": "Merkendorf (91732) oder Geyern (91790)",
+ "plz": "91732",
+ "branche": "landwirtschaft",
+ "stelle_id": 1555,
+ "farbe_primary": "#3C7A1E",
+ "farbe_secondary": "#65B331",
+ "region_badge": "Merkendorf (91732) oder Geyern (91790)",
+ "benefit_top": "Urlaubs- & Weihnachtsgeld",
+ "benefits": [
+  "Urlaubsgeld & Weihnachtsgeld",
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Flexible Arbeitszeiten",
+  "Jobrad-Leasing",
+  "Betriebliche Altersvorsorge & vermögenswirksame Leistungen",
+  "Kostenübernahme für berufliche Zertifizierungen",
+  "Interne Karrierechancen",
+  "Flache Hierarchien & freundliches Arbeitsklima",
+  "Betriebsausflüge, Mitarbeiter-Events & Firmenfeiern",
+  "Gesundheitsangebote"
+ ],
+ "aufgaben": [
+  "Du betreust und berätst unsere landwirtschaftlichen Kunden",
+  "Du nimmst Bestellungen (Saatgut, Dünger, …) telefonisch und per E-Mail an und erfasst sie im System",
+  "Du kümmerst dich um die Warenausgabe und die Buchungen im Warenwirtschafts-/ERP-System",
+  "Du nimmst Waren an, kontrollierst sie und lagerst sie sachgerecht ein",
+  "Du be- und entlädst LKWs (ggf. mit Gabelstapler) und sorgst für Ordnung und Sauberkeit im Lager"
+ ],
+ "anforderung": "Idealerweise bringst du Berufserfahrung im Agrarhandel oder in der Landwirtschaft mit. Du denkst kundenorientiert, trittst freundlich auf und arbeitest selbstständig, zuverlässig und strukturiert. Teamfähigkeit und Verantwortungsbewusstsein gehören für dich dazu – ein Staplerschein ist von Vorteil (oder du bist bereit, ihn zu erwerben).",
+ "fachrichtungen_frage": "Was bringst du mit?",
+ "fachrichtungen": [
+  {
+   "label": "Erfahrung im Agrarhandel",
+   "icon": "🌾",
+   "qualifikationen": [
+    {
+     "label": "Mehrere Jahre Erfahrung",
+     "icon": "💪"
+    },
+    {
+     "label": "Erste Erfahrung",
+     "icon": "🌱"
+    },
+    {
+     "label": "Noch in Ausbildung",
+     "icon": "📘"
+    }
+   ]
+  },
+  {
+   "label": "Erfahrung in der Landwirtschaft",
+   "icon": "🚜",
+   "qualifikationen": [
+    {
+     "label": "Mehrere Jahre Erfahrung",
+     "icon": "💪"
+    },
+    {
+     "label": "Erste Erfahrung",
+     "icon": "🌱"
+    },
+    {
+     "label": "Noch in Ausbildung",
+     "icon": "📘"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1995",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "120",
+    "label": "Mitarbeitende"
+   }
+  ],
+  "text": "Die RWH Franken GmbH ist fest in der Landwirtschaft verwurzelt – „Wir leben Land!“. Landwirte, Betriebe und Privatkunden bekommen hier alles für Feld, Hof und Alltag: Agrar, Märkte, Energie und Dienstleistungen. Im Team erwarten dich flache Hierarchien, ein freundliches Arbeitsklima und interne Karrierechancen."
+ },
+ "kunde_tab": "133 RWH Franken",
+ "quelle": "https://rwh-franken.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/f2-lager-regale-hero.jpg",
+ "bilder": [
+  "img/f1-mitarbeiter-tablet.jpg",
+  "img/f3-team-markt.jpg",
+  "img/f4-standort-lkw.jpg",
+  "img/f5-silos.jpg",
+  "img/f6-standort-luftbild.jpg",
+  "img/f8-getreidelager.jpg"
+ ],
+ "meta_geo": [
+  "Triesdorf Bahnhof 12, 91732 Merkendorf",
+  "91790 Geyern"
+ ]
+}
