@@ -1,40 +1,44 @@
 {
  "firma": "RWH Franken GmbH",
  "firma_genitiv": "der RWH Franken GmbH",
- "stelle": "Vertriebsinnendienst Agrar/Lager (m/w/d)",
- "ort": "Merkendorf (91732) oder Geyern (91790)",
- "plz": "91732",
+ "stelle": "Vertriebsinnendienst Agrar (m/w/d)",
+ "ort": "Geyern (91790)",
+ "plz": "91790",
  "branche": "landwirtschaft",
  "stelle_id": 1555,
  "farbe_primary": "#3C7A1E",
  "farbe_secondary": "#65B331",
- "region_badge": "Merkendorf (91732) oder Geyern (91790)",
+ "region_badge": "Geyern (91790) & Umgebung",
  "benefit_top": "Urlaubs- & Weihnachtsgeld",
  "benefits": [
-  "Urlaubsgeld & Weihnachtsgeld",
   "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Urlaubsgeld & Weihnachtsgeld",
+  "Leistungsgerechte Vergütung",
   "Flexible Arbeitszeiten",
   "Jobrad-Leasing",
   "Betriebliche Altersvorsorge & vermögenswirksame Leistungen",
+  "Verantwortungsvolle Tätigkeit mit Entwicklungsmöglichkeiten & internen Karrierechancen",
   "Kostenübernahme für berufliche Zertifizierungen",
-  "Interne Karrierechancen",
+  "Ermäßigte Preise für Pflanzen und Gartenprodukte",
+  "Sonderkonditionen bei Versicherungen",
   "Flache Hierarchien & freundliches Arbeitsklima",
   "Betriebsausflüge, Mitarbeiter-Events & Firmenfeiern",
   "Gesundheitsangebote"
  ],
  "aufgaben": [
-  "Du betreust und berätst unsere landwirtschaftlichen Kunden",
-  "Du nimmst Bestellungen (Saatgut, Dünger, …) telefonisch und per E-Mail an und erfasst sie im System",
-  "Du kümmerst dich um die Warenausgabe und die Buchungen im Warenwirtschafts-/ERP-System",
-  "Du nimmst Waren an, kontrollierst sie und lagerst sie sachgerecht ein",
-  "Du be- und entlädst LKWs (ggf. mit Gabelstapler) und sorgst für Ordnung und Sauberkeit im Lager"
+  "Du betreust und berätst unsere landwirtschaftlichen Kunden am Telefon und per E-Mail",
+  "Du nimmst Bestellungen an (Saatgut, Dünger, Pflanzenschutzmittel …) und erfasst sie im System",
+  "Du erstellst Angebote und Auftragsbestätigungen",
+  "Du arbeitest eng mit unserem Außendienst und der Logistik zusammen",
+  "Du pflegst Kunden- und Auftragsdaten im ERP-System",
+  "Du unterstützt bei der Planung und Durchführung von Vertriebsaktionen"
  ],
- "anforderung": "Idealerweise bringst du Berufserfahrung im Agrarhandel oder in der Landwirtschaft mit. Du denkst kundenorientiert, trittst freundlich auf und arbeitest selbstständig, zuverlässig und strukturiert. Teamfähigkeit und Verantwortungsbewusstsein gehören für dich dazu – ein Staplerschein ist von Vorteil (oder du bist bereit, ihn zu erwerben).",
- "fachrichtungen_frage": "Was bringst du mit?",
+ "anforderung": "Du hast eine abgeschlossene kaufmännische oder landwirtschaftliche Ausbildung, idealerweise mit Berufserfahrung im Agrarhandel oder in der Landwirtschaft. Du denkst kundenorientiert, trittst kommunikativ und freundlich auf und arbeitest selbstständig und strukturiert. Teamfähigkeit und Verantwortungsbewusstsein gehören für dich dazu.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
  "fachrichtungen": [
   {
-   "label": "Erfahrung im Agrarhandel",
-   "icon": "🌾",
+   "label": "Kaufmännische Ausbildung",
+   "icon": "💼",
    "qualifikationen": [
     {
      "label": "Mehrere Jahre Erfahrung",
@@ -51,7 +55,7 @@
    ]
   },
   {
-   "label": "Erfahrung in der Landwirtschaft",
+   "label": "Landwirtschaftliche Ausbildung",
    "icon": "🚜",
    "qualifikationen": [
     {
@@ -113,17 +117,15 @@
  "kunde_tab": "133 RWH Franken",
  "quelle": "https://rwh-franken.green-careers.de",
  "logo": "logo.png",
- "hero_bild": "img/f2-lager-regale-hero.jpg",
+ "hero_bild": "img/portal/lp-hero-kundenberater-feld.jpg",
  "bilder": [
-  "img/f1-mitarbeiter-tablet.jpg",
-  "img/f3-team-markt.jpg",
-  "img/f4-standort-lkw.jpg",
-  "img/f5-silos.jpg",
-  "img/f6-standort-luftbild.jpg",
-  "img/f8-getreidelager.jpg"
+  "img/portal/lp-01-team-markt.jpg",
+  "img/portal/lp-02-traktor.jpg",
+  "img/portal/lp-03-standort-lkw.jpg",
+  "img/portal/lp-04-getreidelager.jpg",
+  "img/portal/lp-05-standort-luftbild.jpg"
  ],
  "meta_geo": [
-  "Triesdorf Bahnhof 12, 91732 Merkendorf",
   "91790 Geyern"
  ]
 }

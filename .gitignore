@@ -11,3 +11,8 @@ karten-*.json
 img/*-hd.jpg
 meta-bilder/
 roh/
+img/portal/*
+!img/portal/lp-*
+portal-bilder.json
+alt-lager-2026-12-09/
+logo-weiss.png
