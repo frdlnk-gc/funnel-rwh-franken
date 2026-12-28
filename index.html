@@ -365,7 +365,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 16px 34px;t
       <li>Ermäßigte Preise für Pflanzen und Gartenprodukte</li>
       <li>Sonderkonditionen bei Versicherungen</li>
       <li>Flache Hierarchien &amp; freundliches Arbeitsklima</li>
-      <li>Betriebsausflüge, Mitarbeiter-Events &amp; Firmenfeiern</li>
+      <li>Betriebsausflüge, Team-Events &amp; Firmenfeiern</li>
       <li>Gesundheitsangebote</li>
     </ul>
   </div>
@@ -605,7 +605,7 @@ function gcMultiMore(b){var d=b.nextElementSibling,o=d.hasAttribute('hidden');if
 var MULTI_CONSENT_VERSION = '2026-09-07';
 var FACHRICHTUNGEN = [{"label": "Kaufmännische Ausbildung", "icon": "💼", "qualifikationen": [{"label": "Mehrere Jahre Erfahrung", "icon": "💪"}, {"label": "Erste Erfahrung", "icon": "🌱"}, {"label": "Noch in Ausbildung", "icon": "📘"}]}, {"label": "Landwirtschaftliche Ausbildung", "icon": "🚜", "qualifikationen": [{"label": "Mehrere Jahre Erfahrung", "icon": "💪"}, {"label": "Erste Erfahrung", "icon": "🌱"}, {"label": "Noch in Ausbildung", "icon": "📘"}]}, {"label": "Anderer Bereich", "icon": "🔄", "qualifikationen": [{"label": "Ausbildung in anderem Beruf", "icon": "📘"}, {"label": "Erfahren ohne Ausbildung", "icon": "💪"}, {"label": "Noch keine Berufserfahrung", "icon": "🎒"}]}];
 var STELLEN = [];   /* >1 Eintrag = kombinierte Kampagne: Stellen-Auswahl als Frage 1 */
-var QUALIFIKATIONEN = [{"label": "Ausgelernt", "icon": "🎓"}, {"label": "Meister / Techniker", "icon": "🏅"}, {"label": "Erfahren ohne Ausbildung", "icon": "💪"}, {"label": "Quereinsteiger", "icon": "🔄"}];
+var QUALIFIKATIONEN = [{"label": "Ausgelernt", "icon": "🎓"}, {"label": "Meister / Techniker", "icon": "🏅", "anzeige": "Meister / Techniker (m/w/d)"}, {"label": "Erfahren ohne Ausbildung", "icon": "💪"}, {"label": "Quereinsteiger", "icon": "🔄", "anzeige": "Quereinsteiger (m/w/d)"}];
 var FUEHRERSCHEIN = [{"label": "Ja, Klasse B", "icon": "🚗"}, {"label": "Nein", "icon": "❌"}];
 var ZUSATZ = {"verfuegbarkeit": [{"label": "Sofort", "icon": "⚡"}, {"label": "Innerhalb von 4 Wochen", "icon": "📅"}, {"label": "In 1–3 Monaten", "icon": "🗓️"}, {"label": "Muss ich klären", "icon": "🤔"}], "situation": [{"label": "In Festanstellung", "icon": "💼"}, {"label": "Arbeitssuchend", "icon": "🔍"}, {"label": "In Ausbildung / Umschulung", "icon": "🎓"}, {"label": "Selbstständig", "icon": "🛠️"}]};
 
@@ -766,7 +766,7 @@ function renderOptions(boxId, list, field){
     b.setAttribute('data-value',f.label);
     b.innerHTML='<span class="ico"></span><span class="lbl"></span><span class="check"></span>';
     b.querySelector('.ico').textContent=f.icon||'👷';
-    b.querySelector('.lbl').textContent=f.label;
+    b.querySelector('.lbl').textContent=f.anzeige||f.label;
     if(f.sub){ var s=document.createElement('small'); s.className='osub'; s.textContent=f.sub; b.querySelector('.lbl').appendChild(s); }
     box.appendChild(b);
   });
@@ -799,7 +799,7 @@ function renderQualiFor(fachLabel){
     b.setAttribute('data-value',f.label);
     b.innerHTML='<span class="ico"></span><span class="lbl"></span><span class="arr">→</span>';
     b.querySelector('.ico').textContent=f.icon||'👷';
-    b.querySelector('.lbl').textContent=f.label;
+    b.querySelector('.lbl').textContent=f.anzeige||f.label;
     if(f.sub){ var s=document.createElement('small'); s.className='osub'; s.textContent=f.sub; b.querySelector('.lbl').appendChild(s); }
     box.appendChild(b);
   });
